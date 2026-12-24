@@ -5,123 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy – UnikWare</title>
   <link rel="icon" type="image/png" href="assets/images/favicon.png" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/legal.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script>try{var t=localStorage.getItem('uw-theme');if(t)document.documentElement.setAttribute('data-theme',t);else if(window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
-  <style>
-    .legal-hero {
-      background: var(--bg-soft);
-      border-bottom: 1px solid var(--border);
-      padding: 120px 0 56px;
-    }
-    .legal-hero .section-label { margin-bottom: 12px; }
-    .legal-hero h1 {
-      font-size: clamp(1.8rem, 4vw, 2.8rem);
-      font-weight: 800;
-      color: var(--text);
-      margin-bottom: 12px;
-    }
-    .legal-hero p {
-      font-size: 15px;
-      color: var(--text-muted);
-    }
-    .legal-body {
-      padding: 64px 0 96px;
-      background: var(--bg);
-    }
-    .legal-layout {
-      display: grid;
-      grid-template-columns: 220px 1fr;
-      gap: 56px;
-      align-items: start;
-    }
-    /* Sticky TOC */
-    .legal-toc {
-      position: sticky;
-      top: 96px;
-    }
-    .legal-toc h4 {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      color: var(--text-muted);
-      margin-bottom: 14px;
-    }
-    .legal-toc ul {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .legal-toc ul li a {
-      font-size: 13.5px;
-      color: var(--text-muted);
-      text-decoration: none;
-      padding: 5px 10px;
-      border-left: 2px solid var(--border);
-      display: block;
-      transition: color .2s, border-color .2s;
-    }
-    .legal-toc ul li a:hover {
-      color: var(--blue);
-      border-color: var(--blue);
-    }
-    /* Content */
-    .legal-content { max-width: 760px; }
-    .legal-content section { margin-bottom: 48px; }
-    .legal-content h2 {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 14px;
-      padding-bottom: 10px;
-      border-bottom: 1.5px solid var(--border);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .legal-content h2 i {
-      color: var(--blue);
-      font-size: 1rem;
-    }
-    .legal-content p {
-      font-size: 15px;
-      color: var(--text-muted);
-      line-height: 1.8;
-      margin-bottom: 14px;
-    }
-    .legal-content ul {
-      padding-left: 20px;
-      margin-bottom: 14px;
-    }
-    .legal-content ul li {
-      font-size: 15px;
-      color: var(--text-muted);
-      line-height: 1.8;
-      margin-bottom: 6px;
-    }
-    .legal-content a {
-      color: var(--blue);
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .legal-content a:hover { text-decoration: underline; }
-    .legal-highlight {
-      background: var(--blue-light);
-      border-left: 4px solid var(--blue);
-      border-radius: 0 8px 8px 0;
-      padding: 14px 18px;
-      font-size: 14px;
-      color: var(--text);
-      margin-bottom: 20px;
-    }
-    @media (max-width: 768px) {
-      .legal-layout { grid-template-columns: 1fr; }
-      .legal-toc { display: none; }
-    }
-  </style>
+  <script src="assets/js/theme-init.js"></script>
 </head>
 <body>
 
@@ -138,10 +26,10 @@
         <a href="index.html#contact">Contact</a>
       </nav>
       <a href="index.html#contact" class="btn btn-primary nav-cta">Get in Touch <i class="fa-solid fa-arrow-right arrow"></i></a>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
         <i class="fa-solid fa-moon" id="themeIcon"></i>
       </button>
-      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -198,7 +86,7 @@
           <ul>
             <li><strong>Contact information:</strong> Name, email address, phone number, and company name provided via our contact form.</li>
             <li><strong>Project information:</strong> Details about the service you are interested in and your project requirements.</li>
-            <li><strong>Usage data:</strong> Pages visited, time spent on pages, browser type, device type, and IP address (collected automatically via server logs or analytics tools).</li>
+            <li><strong>Usage data:</strong> Basic server logs from our hosting provider (e.g., IP address, browser type, pages visited) may be collected automatically.</li>
             <li><strong>Communication records:</strong> Emails, messages, or other correspondence you send us.</li>
           </ul>
           <p>We do not collect sensitive personal data such as payment card numbers, government ID numbers, or health information through this website.</p>
@@ -221,21 +109,21 @@
           <h2><i class="fa-solid fa-share-nodes"></i> Sharing Your Information</h2>
           <p>We do not sell, trade, or rent your personal information to third parties. We may share information only in the following limited circumstances:</p>
           <ul>
-            <li><strong>Service providers:</strong> Trusted third-party tools we use to operate our business (e.g., email delivery, analytics), who are contractually bound to keep your data confidential.</li>
+            <li><strong>Service providers:</strong> Trusted third-party tools we use to operate our business (e.g., email delivery, form processing), who are contractually bound to keep your data confidential.</li>
             <li><strong>Legal requirements:</strong> If required by law, court order, or government authority.</li>
             <li><strong>Business transfers:</strong> In the event of a merger, acquisition, or sale of assets, your information may be transferred as part of that transaction.</li>
           </ul>
         </section>
 
         <section id="cookies">
-          <h2><i class="fa-solid fa-cookie-bite"></i> Cookies</h2>
-          <p>Our website may use cookies and similar tracking technologies to enhance your browsing experience. Cookies are small files stored on your device that help us understand how visitors interact with our site.</p>
-          <p>Types of cookies we may use:</p>
+          <h2><i class="fa-solid fa-cookie-bite"></i> Cookies &amp; Local Storage</h2>
+          <p>Our website uses minimal client-side storage to improve your experience. We do not use third-party analytics or advertising cookies.</p>
+          <p>What we store locally:</p>
           <ul>
-            <li><strong>Essential cookies:</strong> Required for the website to function correctly.</li>
-            <li><strong>Analytics cookies:</strong> Help us understand website traffic and usage patterns (e.g., Google Analytics).</li>
+            <li><strong>Theme preference:</strong> Saved in your browser's local storage so dark/light mode persists between visits.</li>
+            <li><strong>Session data:</strong> A session flag so the welcome splash screen is not shown on every page load within the same browsing session.</li>
           </ul>
-          <p>You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, some features of our website may not function properly without cookies.</p>
+          <p>You can clear this data at any time through your browser settings. Some features (such as theme persistence) may not work as expected if local storage is disabled.</p>
         </section>
 
         <section id="data-retention">
@@ -304,6 +192,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/script.js"></script>
+  <script src="assets/js/common.js"></script>
 </body>
 </html>

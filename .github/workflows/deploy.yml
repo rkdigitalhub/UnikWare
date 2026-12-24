@@ -1,0 +1,39 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Inject Web3Forms config
+        run: |
+          if [ -z "${{ secrets.WEB3FORMS_ACCESS_KEY }}" ]; then
+            echo "WEB3FORMS_ACCESS_KEY secret is not set — contact form will use mailto fallback."
+            cp assets/js/config.example.js assets/js/config.js
+          else
+            printf "window.UNIKWARE_CONFIG = {\n  web3formsAccessKey: '%s',\n};\n" "${{ secrets.WEB3FORMS_ACCESS_KEY }}" > assets/js/config.js
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
