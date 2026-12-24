@@ -51,6 +51,17 @@
     validators[id].errEl = document.getElementById('err-' + id.replace('cf-', ''));
   });
 
+  /* Preselect enquiry type from ?service= (product page CTAs) */
+  try {
+    var want = new URLSearchParams(window.location.search).get('service');
+    if (want) {
+      var sel = document.getElementById('cf-service');
+      Array.prototype.forEach.call(sel.options, function (opt) {
+        if (opt.value.toLowerCase().indexOf(want.toLowerCase()) !== -1) sel.value = opt.value;
+      });
+    }
+  } catch (e) {}
+
   function fieldInput(el) {
     return el.closest('.input-wrap').querySelector('input, select, textarea');
   }

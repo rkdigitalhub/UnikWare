@@ -3,566 +3,506 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- <title>UnikWare – Building Scalable Software for the Digital Future</title> -->
-   <title>UnikWare | Software Development & Digital Solutions</title>
+  <title>UnikWare — Digital Products, Technology & Learning</title>
+  <meta name="description" content="UnikWare builds purposeful digital products and delivers technology-driven learning — along with custom software, web and mobile apps, and ERP solutions." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://unikware.in/" />
 
-<meta name="description"
-content="UnikWare builds scalable software solutions, web applications, mobile apps, and ERP systems for modern businesses.">
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="UnikWare" />
+  <meta property="og:title" content="UnikWare — Building Digital Products. Empowering People Through Technology." />
+  <meta property="og:description" content="We turn meaningful ideas into digital products and create technology-driven learning experiences." />
+  <meta property="og:url" content="https://unikware.in/" />
+  <meta property="og:image" content="https://unikware.in/assets/images/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-<meta name="keywords"
-content="software company, web development, mobile app development, ERP software, software solutions, UnikWare">
-
-<meta name="author" content="UnikWare">
-
-<meta property="og:title" content="UnikWare">
-<meta property="og:description"
-content="Building scalable software for the digital future.">
-<meta property="og:image" content="https://unikware.in/assets/preview.png">
-<meta property="og:url" content="https://unikware.in">
-
-<meta name="robots" content="index, follow">
-  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script src="assets/js/theme-init.js"></script>
+  <script src="/assets/js/theme-init.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "UnikWare",
+    "url": "https://unikware.in/",
+    "logo": "https://unikware.in/assets/images/logo.png",
+    "description": "Technology company building digital products and delivering structured, mentor-led learning.",
+    "email": "hello@unikware.in",
+    "address": { "@type": "PostalAddress", "addressLocality": "Chennai", "addressRegion": "Tamil Nadu", "addressCountry": "IN" }
+  }
+  </script>
 </head>
 <body>
 
-  <!-- ═══════════ SPLASH SCREEN ═══════════ -->
-  <div class="splash-screen" id="splashScreen">
-    <div class="splash-inner">
-      <img src="assets/images/favicon.png" alt="UnikWare" class="splash-logo" />
-    </div>
-  </div>
-
-  <!-- ═══════════ NAVBAR ═══════════ -->
-  <header class="navbar" id="navbar">
+  <!-- ═══════════ HEADER ═══════════ -->
+  <header class="site-header" id="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="UnikWare" class="logo-img" /></a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#home" class="active">Home</a>
-        <a href="#services">Services</a>
-        <a href="#solutions">Solutions</a>
-        <a href="#about">About Us</a>
-        <a href="#careers">Careers</a>
+      <a href="/" class="logo" aria-label="UnikWare — home"><img src="/assets/images/logo.png" alt="UnikWare" class="logo-img" width="164" height="40" /></a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="/" class="active">Home</a>
+        <div class="nav-item has-sub">
+          <a href="/products/" class="nav-link">Products</a>
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-label="Toggle products menu"><i class="fa-solid fa-chevron-down"></i></button>
+          <div class="submenu">
+            <a href="/products/uniknexus/"><strong>UnikNexus</strong><span>Campus community ecosystem</span></a>
+            <a href="/products/uniklearn/"><strong>UnikLearn</strong><span>Digital learning platform</span></a>
+            <a href="/products/unikquest/"><strong>UnikQuest</strong><span>Survey &amp; feedback platform</span></a>
+            <a href="/products/unikclinic/"><strong>UnikClinic</strong><span>Clinic &amp; patient workflows</span></a>
+            <a href="/products/" class="submenu-all"><strong>All products <i class="fa-solid fa-arrow-right"></i></strong></a>
+          </div>
+        </div>
+        <a href="/services/">Services</a>
+        <a href="/products/uniklearn/">Learning</a>
+        <a href="/about/">About Us</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a href="#contact" class="btn btn-primary nav-cta">Get in Touch <i class="fa-solid fa-arrow-right arrow"></i></a>
-      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-        <i class="fa-solid fa-moon" id="themeIcon"></i>
-      </button>
-      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary nav-cta">Let's Talk</a>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- ═══════════ HERO ═══════════ -->
-  <section class="hero" id="home">
-    <div class="container hero-inner">
-      <div class="hero-text" data-animate>
-        <div class="badge">SOFTWARE. SOLUTIONS. GROWTH.</div>
-        <h1>Building Scalable Software for the <span class="highlight">Digital Future</span></h1>
-        <p>We design and develop powerful software, web applications, mobile apps, and ERP solutions for modern businesses.</p>
-        <div class="hero-btns">
-          <a href="#contact" class="btn btn-primary">Get Started <i class="fa-solid fa-arrow-right arrow"></i></a>
-          <a href="#solutions" class="btn btn-outline">View Solutions <i class="fa-solid fa-arrow-right arrow"></i></a>
-        </div>
-        <div class="hero-social-proof">
-          <div class="proof-avatars">
-            <span class="avatar av1"></span>
-            <span class="avatar av2"></span>
-            <span class="avatar av3"></span>
+  <main>
+    <!-- ═══════════ 1 · HERO ═══════════ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text" data-animate>
+          <span class="hero-eyebrow">PRODUCTS · TECHNOLOGY · LEARNING</span>
+          <h1>Building Digital Products. Empowering People Through <span class="accent-text">Technology.</span></h1>
+          <p class="hero-sub">At UnikWare, we turn meaningful ideas into digital products and create technology-driven learning experiences that help businesses, institutions and individuals move forward.</p>
+          <div class="hero-btns">
+            <a href="/products/" class="btn btn-primary">Explore Our Products <i class="fa-solid fa-arrow-right arrow"></i></a>
+            <a href="#contact" class="btn btn-outline">Work With Us <i class="fa-solid fa-arrow-right arrow"></i></a>
           </div>
-          <div class="proof-text">
-            <span class="proof-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <strong>5.0</strong></span>
-            <span class="proof-label">Trusted by businesses across industries</span>
+          <div class="hero-points">
+            <span class="hero-point"><i class="fa-solid fa-cube"></i> Product engineering</span>
+            <span class="hero-point"><i class="fa-solid fa-graduation-cap"></i> Mentor-led learning</span>
+            <span class="hero-point"><i class="fa-solid fa-handshake"></i> Technology partnerships</span>
           </div>
         </div>
-      </div>
-      <div class="hero-visual" data-animate data-delay="200">
-        <img src="assets/images/u2.png" alt="UnikWare Platform" class="hero-img" id="heroImg" />
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════ SERVICES ═══════════ -->
-  <section class="services section-pad" id="services">
-    <div class="container">
-      <div class="section-label">OUR SERVICES</div>
-      <h2 class="section-title">Solutions that drive your business forward</h2>
-
-      <div class="svc-circle-wrap">
-
-        <!-- Left labels -->
-        <div class="svc-labels svc-labels-left">
-          <div class="svc-label" data-seg="3">
-            <h4>Software Development</h4>
-            <p>Custom software solutions built for scalability, performance, and long-term growth.</p>
-          </div>
-          <div class="svc-label" data-seg="2">
-            <h4>Mobile Apps</h4>
-            <p>Native and cross-platform apps delivering seamless user experiences.</p>
-          </div>
-        </div>
-
-        <!-- SVG Donut -->
-        <div class="svc-donut-wrap">
-          <svg class="svc-donut" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="sg0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#60b0ff"/><stop offset="100%" stop-color="#3b82f6"/></linearGradient>
-              <linearGradient id="sg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#4f8ef7"/><stop offset="100%" stop-color="#2563eb"/></linearGradient>
-              <linearGradient id="sg2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5b45d8"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
-              <linearGradient id="sg3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#3a67e0"/><stop offset="100%" stop-color="#4338ca"/></linearGradient>
-              <filter id="seg-shadow" x="-20%" y="-20%" width="140%" height="140%">
-                <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="rgba(30,40,120,0.18)"/>
-              </filter>
-            </defs>
-            <!-- seg 0: top-right (-90 to 0 deg) -->
-            <path class="svc-seg" data-seg="0" data-title="Web Applications" data-icon="fa-globe" data-color="#3b82f6" d="M200,200 L200,25 A175,175 0 0,1 375,200 Z" fill="url(#sg0)" />
-            <!-- seg 1: bottom-right (0 to 90 deg) -->
-            <path class="svc-seg" data-seg="1" data-title="ERP Solutions" data-icon="fa-layer-group" data-color="#2563eb" d="M200,200 L375,200 A175,175 0 0,1 200,375 Z" fill="url(#sg1)" />
-            <!-- seg 2: bottom-left (90 to 180 deg) -->
-            <path class="svc-seg" data-seg="2" data-title="Mobile Apps" data-icon="fa-mobile-screen-button" data-color="#7c3aed" d="M200,200 L200,375 A175,175 0 0,1 25,200 Z" fill="url(#sg2)" />
-            <!-- seg 3: top-left (180 to 270 deg) -->
-            <path class="svc-seg" data-seg="3" data-title="Software Dev" data-icon="fa-laptop-code" data-color="#4338ca" d="M200,200 L25,200 A175,175 0 0,1 200,25 Z" fill="url(#sg3)" />
-            <!-- Inner hole -->
-            <circle cx="200" cy="200" r="90" fill="white"/>
-            <!-- Gaps -->
-            <circle cx="200" cy="200" r="175" fill="none" stroke="white" stroke-width="5"/>
-            <circle cx="200" cy="200" r="90"  fill="none" stroke="white" stroke-width="5"/>
-            <line x1="200" y1="25"  x2="200" y2="200" stroke="white" stroke-width="5"/>
-            <line x1="375" y1="200" x2="200" y2="200" stroke="white" stroke-width="5"/>
-            <line x1="200" y1="375" x2="200" y2="200" stroke="white" stroke-width="5"/>
-            <line x1="25"  y1="200" x2="200" y2="200" stroke="white" stroke-width="5"/>
-            <!-- Icons centred at midpoint radius=132.5, midangle of each 90° segment -->
-            <!-- seg0 midangle=-45°: (294,106) -->
-            <foreignObject class="svc-fo" data-seg="0" x="272" y="84"  width="44" height="44"><div class="svc-fo-inner"><i class="fa-solid fa-globe"></i></div></foreignObject>
-            <!-- seg1 midangle=45°: (294,294) -->
-            <foreignObject class="svc-fo" data-seg="1" x="272" y="272" width="44" height="44"><div class="svc-fo-inner"><i class="fa-solid fa-layer-group"></i></div></foreignObject>
-            <!-- seg2 midangle=135°: (106,294) -->
-            <foreignObject class="svc-fo" data-seg="2" x="84"  y="272" width="44" height="44"><div class="svc-fo-inner"><i class="fa-solid fa-mobile-screen-button"></i></div></foreignObject>
-            <!-- seg3 midangle=225°: (106,106) -->
-            <foreignObject class="svc-fo" data-seg="3" x="84"  y="84"  width="44" height="44"><div class="svc-fo-inner"><i class="fa-solid fa-laptop-code"></i></div></foreignObject>
-          </svg>
-          <!-- Center popup shown on segment hover -->
-          <div class="svc-center" id="svcCenter">
-            <i class="svc-center-icon fa-solid fa-circle-dot"></i>
-            <span class="svc-center-title">Our Services</span>
-          </div>
-        </div>
-
-        <!-- Right labels -->
-        <div class="svc-labels svc-labels-right">
-          <div class="svc-label" data-seg="0">
-            <h4>Web Applications</h4>
-            <p>Modern, responsive, high-performance web apps tailored to your goals.</p>
-          </div>
-          <div class="svc-label" data-seg="1">
-            <h4>ERP Solutions</h4>
-            <p>End-to-end ERP systems to streamline operations and boost efficiency.</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════ HOW WE WORK ═══════════ -->
-  <section class="process section-pad" id="solutions">
-    <div class="container">
-      <div class="section-label">HOW WE WORK</div>
-      <h2 class="section-title">A simple process. Powerful results.</h2>
-      <div class="process-steps">
-        <div class="step" data-animate>
-          <div class="step-icon-wrap">
-            <i class="fa-solid fa-users"></i>
-          </div>
-          <div class="step-content">
-            <div class="step-number">01</div>
-            <h3>Understand</h3>
-            <p>We analyze your business needs and define the right solution.</p>
-          </div>
-        </div>
-        <div class="step-connector" aria-hidden="true"></div>
-        <div class="step" data-animate data-delay="150">
-          <div class="step-icon-wrap">
-            <i class="fa-solid fa-code"></i>
-          </div>
-          <div class="step-content">
-            <div class="step-number">02</div>
-            <h3>Build</h3>
-            <p>We design, develop and test with focus on quality and scalability.</p>
-          </div>
-        </div>
-        <div class="step-connector" aria-hidden="true"></div>
-        <div class="step" data-animate data-delay="300">
-          <div class="step-icon-wrap">
-            <i class="fa-solid fa-chart-line"></i>
-          </div>
-          <div class="step-content">
-            <div class="step-number">03</div>
-            <h3>Scale</h3>
-            <p>We deploy, support and help you grow with continuous improvement.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════ WHY UNIKWARE ═══════════ -->
-  <section class="why section-pad" id="about">
-    <div class="container">
-      <div class="section-label">WHY UNIKWARE</div>
-      <h2 class="section-title">Technology with purpose. Solutions with impact.</h2>
-      <div class="why-grid">
-        <div class="why-item" data-animate>
-          <div class="why-icon">
-            <i class="fa-solid fa-shield-halved"></i>
-          </div>
-          <div>
-            <h4>Product-First Thinking</h4>
-            <p>We build solutions that are reliable, scalable and future-ready.</p>
-          </div>
-        </div>
-        <div class="why-item" data-animate data-delay="100">
-          <div class="why-icon">
+        <div class="hero-visual" data-animate data-delay="200">
+          <img src="/assets/images/header.webp" alt="UnikWare product engineering illustration" class="hero-img" id="heroImg" width="939" height="787" fetchpriority="high" />
+          <div class="hero-chip chip-products">
             <i class="fa-solid fa-layer-group"></i>
+            <div>Product Ecosystem<small>Four products in the works</small></div>
           </div>
-          <div>
-            <h4>Scalable Architecture</h4>
-            <p>Our systems are designed to grow with your business.</p>
-          </div>
-        </div>
-        <div class="why-item" data-animate data-delay="200">
-          <div class="why-icon">
-            <i class="fa-solid fa-file-code"></i>
-          </div>
-          <div>
-            <h4>Clean &amp; Maintainable Code</h4>
-            <p>We follow best practices to deliver quality that lasts.</p>
-          </div>
-        </div>
-        <div class="why-item" data-animate data-delay="300">
-          <div class="why-icon">
-            <i class="fa-solid fa-people-group"></i>
-          </div>
-          <div>
-            <h4>Real-World Experience</h4>
-            <p>We have worked with businesses across various industries.</p>
+          <div class="hero-chip chip-learning">
+            <i class="fa-solid fa-infinity"></i>
+            <div>Learn Infinity<small>Practical technology education</small></div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ═══════════ STATS BAND ═══════════ -->
-  <section class="stats-band">
-    <div class="container stats-inner">
-      <div class="stat-item" data-animate>
-        <div class="stat-num" data-count="50" data-suffix="+">50+</div>
-        <div class="stat-desc">Projects Delivered</div>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item" data-animate data-delay="100">
-        <div class="stat-num" data-count="30" data-suffix="+">30+</div>
-        <div class="stat-desc">Happy Clients</div>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item" data-animate data-delay="200">
-        <div class="stat-num" data-count="98" data-suffix="%">98%</div>
-        <div class="stat-desc">On-time Delivery</div>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item" data-animate data-delay="300">
-        <div class="stat-num" data-count="5" data-suffix="+">5+</div>
-        <div class="stat-desc">Years of Experience</div>
-      </div>
-    </div>
-  </section>
+    <!-- ═══════════ 2 · TWO PILLARS ═══════════ -->
+    <section class="pillars section-pad" id="pillars">
+      <div class="container">
+        <span class="section-label">WHAT WE DO</span>
+        <h2 class="section-title">Two Pillars. One Purpose.</h2>
+        <p class="section-sub">UnikWare is not just a service provider — we are building our own product ecosystem while helping people and organisations solve technology challenges.</p>
 
-  <!-- ═══════════ VISION + COMING SOON ═══════════ -->
-  <section class="vision-section" id="careers">
-    <div class="vision-bg">
-      <div class="container vision-inner">
-        <div class="vision-left" data-animate>
-          <div class="section-label light">OUR VISION</div>
-          <h2>Building products that <span class="highlight-light">scale globally.</span></h2>
-          <p>We are not just a service company. We are building powerful products that solve real-world problems.</p>
-          <a href="#about" class="learn-more light">Learn More About Us <i class="fa-solid fa-arrow-right arrow"></i></a>
+        <div class="pillar-grid">
+          <div class="pillar-card pillar-product" data-animate>
+            <div class="pillar-icon"><i class="fa-solid fa-cubes"></i></div>
+            <div class="pillar-tag">Pillar 01</div>
+            <h3>Product Development</h3>
+            <p>We design and build digital products that solve practical challenges, simplify workflows and create meaningful experiences.</p>
+            <a href="/products/" class="pillar-cta">Explore Our Products <i class="fa-solid fa-arrow-right arrow"></i></a>
+          </div>
+          <div class="pillar-card pillar-learn" data-animate data-delay="150">
+            <div class="pillar-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="pillar-tag">Pillar 02</div>
+            <h3>Learning &amp; Education</h3>
+            <p>We create structured, mentor-led learning experiences that help learners build practical skills and prepare for real-world opportunities.</p>
+            <a href="/products/uniklearn/" class="pillar-cta">Explore Learning <i class="fa-solid fa-arrow-right arrow"></i></a>
+          </div>
         </div>
-        <div class="vision-right">
-          <div class="section-label light">PRODUCTS IN PROGRESS</div>
-          <div class="coming-cards">
-            <div class="coming-card" data-animate>
-              <div class="coming-icon">
-                <i class="fa-solid fa-graduation-cap"></i>
+      </div>
+    </section>
+
+    <!-- ═══════════ 3 · OUR PRODUCTS ═══════════ -->
+    <section class="products-section section-pad" id="products">
+      <div class="container">
+        <span class="section-label">OUR PRODUCTS</span>
+        <h2 class="section-title">Ideas transformed into purposeful products.</h2>
+        <p class="section-sub">A growing ecosystem of products — each one built around a real problem worth solving.</p>
+
+        <div class="product-grid">
+          <a href="/products/uniknexus/" class="product-card" data-accent="nexus" data-animate>
+            <div class="product-card-top">
+              <span class="product-mark">N</span>
+              <span class="status-chip">Built &amp; tested · Launching soon</span>
+            </div>
+            <h3>UnikNexus</h3>
+            <p class="product-pos">Your campus. Your community. Your connections.</p>
+            <p>A digital campus ecosystem bringing students, alumni and institutions closer together — connections that continue beyond classrooms and graduation.</p>
+            <span class="product-cat">Campus &amp; Community</span>
+            <span class="link-arrow accent">Discover UnikNexus <i class="fa-solid fa-arrow-right arrow"></i></span>
+          </a>
+
+          <a href="/products/uniklearn/" class="product-card" data-accent="learn" data-animate data-delay="100">
+            <div class="product-card-top">
+              <span class="product-mark">L</span>
+              <span class="status-chip">Active programme</span>
+            </div>
+            <h3>UnikLearn</h3>
+            <p class="product-pos">A smarter way to learn, teach and grow.</p>
+            <p>UnikWare's digital learning platform making structured learning, skill development and mentorship more accessible — home of the Learn Infinity initiative.</p>
+            <span class="product-cat">Education Technology</span>
+            <span class="link-arrow accent">Discover UnikLearn <i class="fa-solid fa-arrow-right arrow"></i></span>
+          </a>
+
+          <a href="/products/unikquest/" class="product-card" data-accent="quest" data-animate data-delay="200">
+            <div class="product-card-top">
+              <span class="product-mark">Q</span>
+              <span class="status-chip">In development</span>
+            </div>
+            <h3>UnikQuest</h3>
+            <p class="product-pos">Ask better questions. Discover better answers.</p>
+            <p>A survey and feedback platform helping organisations collect responses, understand opinions and turn feedback into meaningful insights.</p>
+            <span class="product-cat">Feedback &amp; Insights</span>
+            <span class="link-arrow accent">Discover UnikQuest <i class="fa-solid fa-arrow-right arrow"></i></span>
+          </a>
+
+          <a href="/products/unikclinic/" class="product-card" data-accent="clinic" data-animate data-delay="300">
+            <div class="product-card-top">
+              <span class="product-mark">C</span>
+              <span class="status-chip">Product concept</span>
+            </div>
+            <h3>UnikClinic</h3>
+            <p class="product-pos">Better clinic operations. Stronger patient relationships.</p>
+            <p>A healthcare technology concept connecting clinic management and patient engagement through a unified digital experience.</p>
+            <span class="product-cat">Healthcare Technology</span>
+            <span class="link-arrow accent">Discover UnikClinic <i class="fa-solid fa-arrow-right arrow"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 4 · SERVICES ═══════════ -->
+    <section class="services-section section-pad" id="services">
+      <div class="container">
+        <span class="section-label">OUR SERVICES</span>
+        <h2 class="section-title">Technology built around your needs.</h2>
+        <p class="section-sub">Alongside our products, we partner with businesses and institutions to design, build and maintain software that works.</p>
+
+        <div class="service-list">
+          <div class="service-row" data-animate>
+            <span class="service-row-icon"><i class="fa-solid fa-code"></i></span>
+            <div>
+              <h3>Custom Software Development</h3>
+              <p>Purpose-built software shaped around your workflows — designed for reliability, maintainability and long-term value.</p>
+            </div>
+          </div>
+          <div class="service-row" data-animate data-delay="60">
+            <span class="service-row-icon"><i class="fa-solid fa-globe"></i></span>
+            <div>
+              <h3>Web Applications</h3>
+              <p>Responsive, high-performance web applications that are secure, accessible and ready to scale with your users.</p>
+            </div>
+          </div>
+          <div class="service-row" data-animate data-delay="120">
+            <span class="service-row-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+            <div>
+              <h3>Mobile Applications</h3>
+              <p>Thoughtfully designed mobile experiences that feel fast and native — built to keep users coming back.</p>
+            </div>
+          </div>
+          <div class="service-row" data-animate data-delay="180">
+            <span class="service-row-icon"><i class="fa-solid fa-layer-group"></i></span>
+            <div>
+              <h3>ERP &amp; Business Solutions</h3>
+              <p>Integrated systems that streamline operations, reduce manual work and give teams a clear view of the business.</p>
+            </div>
+          </div>
+          <div class="service-row" data-animate data-delay="240">
+            <span class="service-row-icon"><i class="fa-solid fa-compass"></i></span>
+            <div>
+              <h3>Technology Consulting</h3>
+              <p>Practical guidance on architecture, tooling and delivery — helping you make confident technology decisions.</p>
+            </div>
+          </div>
+          <div class="service-row" data-animate data-delay="300">
+            <span class="service-row-icon"><i class="fa-solid fa-pen-ruler"></i></span>
+            <div>
+              <h3>UI/UX &amp; Product Engineering</h3>
+              <p>User-focused design and product thinking — from early concepts and prototypes to polished, production-ready interfaces.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="services-more">
+          <a href="/services/" class="btn btn-outline">Explore All Services <i class="fa-solid fa-arrow-right arrow"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 5 · HOW WE WORK ═══════════ -->
+    <section class="process section-pad" id="process">
+      <div class="container">
+        <span class="section-label">HOW WE WORK</span>
+        <h2 class="section-title">A clear path from idea to impact.</h2>
+        <p class="section-sub">Every engagement — product or project — follows the same disciplined, collaborative process.</p>
+
+        <div class="process-steps">
+          <div class="step-card" data-animate>
+            <div class="step-num">01</div>
+            <h3>Discover</h3>
+            <p>Understand the problem, the people it affects and the goals that define success.</p>
+          </div>
+          <div class="step-card" data-animate data-delay="100">
+            <div class="step-num">02</div>
+            <h3>Define</h3>
+            <p>Identify the right approach, scope and solution before a line of code is written.</p>
+          </div>
+          <div class="step-card" data-animate data-delay="200">
+            <div class="step-num">03</div>
+            <h3>Design &amp; Build</h3>
+            <p>Create intuitive experiences and develop reliable software, iteratively and transparently.</p>
+          </div>
+          <div class="step-card" data-animate data-delay="300">
+            <div class="step-num">04</div>
+            <h3>Evolve</h3>
+            <p>Improve, maintain and scale the solution as needs grow and opportunities emerge.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 6 · ABOUT ═══════════ -->
+    <section class="section-pad" id="about">
+      <div class="container">
+        <div class="about-strip" data-animate>
+          <span class="section-label">ABOUT UNIKWARE</span>
+          <h2>We build with purpose. We grow through innovation.</h2>
+          <p>UnikWare is driven by a simple belief: technology should solve meaningful problems and create opportunities.</p>
+          <p>We combine product thinking, engineering and learning to build solutions that make a difference — for the businesses we work with and the people who learn with us.</p>
+          <a href="/about/" class="link-arrow">More about UnikWare <i class="fa-solid fa-arrow-right arrow"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 7 · WHY UNIKWARE ═══════════ -->
+    <section class="why section-pad pt-0" id="why">
+      <div class="container">
+        <span class="section-label">WHY UNIKWARE</span>
+        <h2 class="section-title">A partner that thinks in products, not just projects.</h2>
+
+        <div class="why-grid">
+          <div class="why-item" data-animate>
+            <span class="why-icon"><i class="fa-solid fa-cube"></i></span>
+            <div>
+              <h3>Product-first mindset</h3>
+              <p>We build our own products — so we approach your challenges with the same ownership and long-term thinking.</p>
+            </div>
+          </div>
+          <div class="why-item" data-animate data-delay="80">
+            <span class="why-icon"><i class="fa-solid fa-gears"></i></span>
+            <div>
+              <h3>Practical engineering</h3>
+              <p>Solutions chosen because they work — maintainable code, sensible architecture and honest trade-offs.</p>
+            </div>
+          </div>
+          <div class="why-item" data-animate data-delay="160">
+            <span class="why-icon"><i class="fa-solid fa-users"></i></span>
+            <div>
+              <h3>User-focused design</h3>
+              <p>Every decision is anchored to the people who will actually use what we build.</p>
+            </div>
+          </div>
+          <div class="why-item" data-animate data-delay="240">
+            <span class="why-icon"><i class="fa-solid fa-arrow-trend-up"></i></span>
+            <div>
+              <h3>Scalable &amp; maintainable</h3>
+              <p>Built to grow — systems designed to evolve without painful rewrites.</p>
+            </div>
+          </div>
+          <div class="why-item" data-animate data-delay="320">
+            <span class="why-icon"><i class="fa-solid fa-infinity"></i></span>
+            <div>
+              <h3>Continuous learning</h3>
+              <p>Learning is in our DNA — we improve our craft with every product and every programme.</p>
+            </div>
+          </div>
+          <div class="why-item" data-animate data-delay="400">
+            <span class="why-icon"><i class="fa-solid fa-handshake-angle"></i></span>
+            <div>
+              <h3>Partnership approach</h3>
+              <p>We work alongside your team — transparent communication, shared goals and no surprises.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 8 · CONTACT ═══════════ -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-info" data-animate>
+          <span class="section-label">GET IN TOUCH</span>
+          <h2>Have an idea? Let's build something meaningful.</h2>
+          <p>Whether it's a product enquiry, a software project, a learning partnership or an institutional collaboration — we'd love to hear from you.</p>
+          <ul class="contact-meta">
+            <li>
+              <span class="contact-meta-icon"><i class="fa-solid fa-envelope"></i></span>
+              <a href="mailto:hello@unikware.in">hello@unikware.in</a>
+            </li>
+            <li>
+              <span class="contact-meta-icon"><i class="fa-solid fa-phone"></i></span>
+              <a href="tel:+919043669210">+91 90436 69210</a>
+            </li>
+            <li>
+              <span class="contact-meta-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <span>Chennai, Tamil Nadu, India — working worldwide</span>
+            </li>
+          </ul>
+          <div class="enquiry-tags">
+            <span class="enquiry-tag"><i class="fa-solid fa-circle"></i> Product enquiries</span>
+            <span class="enquiry-tag"><i class="fa-solid fa-circle"></i> Software development</span>
+            <span class="enquiry-tag"><i class="fa-solid fa-circle"></i> Learning partnerships</span>
+            <span class="enquiry-tag"><i class="fa-solid fa-circle"></i> Institutional collaborations</span>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap" data-animate data-delay="150">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cf-name">Full Name <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-user input-icon"></i>
+                  <input type="text" id="cf-name" name="from_name" placeholder="Your name" required autocomplete="name" />
+                </div>
+                <span class="field-error" id="err-name"></span>
               </div>
-              <h4>Learning Platform</h4>
-              <p>An advanced eLearning platform for modern educators and learners.</p>
-              <span class="coming-tag">Coming Soon</span>
-            </div>
-            <div class="coming-card" data-animate data-delay="100">
-              <div class="coming-icon">
-                <i class="fa-solid fa-boxes-stacked"></i>
+              <div class="form-group">
+                <label for="cf-email">Email Address <span class="req">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-envelope input-icon"></i>
+                  <input type="email" id="cf-email" name="from_email" placeholder="you@example.com" required autocomplete="email" />
+                </div>
+                <span class="field-error" id="err-email"></span>
               </div>
-              <h4>ERP Solutions</h4>
-              <p>Smart ERP systems to simplify and automate your operations.</p>
-              <span class="coming-tag">Coming Soon</span>
             </div>
-            <div class="coming-card" data-animate data-delay="200">
-              <div class="coming-icon">
-                <i class="fa-solid fa-cloud"></i>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cf-phone">Phone Number</label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-phone input-icon"></i>
+                  <input type="tel" id="cf-phone" name="phone" placeholder="+91 00000 00000" autocomplete="tel" />
+                </div>
               </div>
-              <h4>SaaS Products</h4>
-              <p>A suite of SaaS tools designed to help businesses grow.</p>
-              <span class="coming-tag">Coming Soon</span>
+              <div class="form-group">
+                <label for="cf-company">Company / Institution</label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-building input-icon"></i>
+                  <input type="text" id="cf-company" name="company" placeholder="Organisation name" autocomplete="organization" />
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════ TESTIMONIALS ═══════════ -->
-  <section class="testimonials section-pad" id="testimonials">
-    <div class="container">
-      <div class="section-label">WHAT OUR CLIENTS SAY</div>
-      <h2 class="section-title">Real results. Real feedback.</h2>
-      <div class="testi-grid">
-        <div class="testi-card" data-animate>
-          <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
-          <p>UnikWare delivered a robust ERP solution that transformed how we operate. Their team is professional, dedicated and delivers on time.</p>
-          <div class="testi-author">
-            <span class="testi-avatar ta1"></span>
-            <div>
-              <strong>Rajesh Kumar</strong>
-              <span>Operations Head, TechNova</span>
-            </div>
-          </div>
-        </div>
-        <div class="testi-card" data-animate data-delay="100">
-          <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
-          <p>Excellent work on our web application. They understood our needs perfectly and built a solution that exceeded our expectations.</p>
-          <div class="testi-author">
-            <span class="testi-avatar ta2"></span>
-            <div>
-              <strong>Priya Nair</strong>
-              <span>CTO, BrightLine</span>
-            </div>
-          </div>
-        </div>
-        <div class="testi-card" data-animate data-delay="200">
-          <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
-          <p>The mobile app developed by UnikWare is fast, secure and loved by our users. Great communication and support throughout the project.</p>
-          <div class="testi-author">
-            <span class="testi-avatar ta3"></span>
-            <div>
-              <strong>Aravinth S</strong>
-              <span>Founder, Flexa</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════ CTA BANNER ═══════════ -->
-  <section class="cta-banner">
-    <div class="container cta-banner-inner">
-      <div class="cta-banner-text" data-animate>
-        <i class="fa-solid fa-rocket cta-banner-icon"></i>
-        <div>
-          <h2>Let's build something impactful together.</h2>
-          <p>Have a project in mind? Let's discuss how we can help you achieve your goals.</p>
-        </div>
-      </div>
-      <a href="#contact" class="btn btn-white" data-animate data-delay="100">Contact Us <i class="fa-solid fa-arrow-right arrow"></i></a>
-    </div>
-  </section>
-
-  <!-- ═══════════ CONTACT ═══════════ -->
-  <section class="contact-section section-pad" id="contact">
-    <div class="contact-bg-dots"></div>
-    <div class="container contact-inner">
-
-      <!-- Left: info -->
-      <div class="contact-info" data-animate>
-        <div class="section-label">CONTACT US</div>
-        <h2>Let's build something <span class="highlight">impactful together.</span></h2>
-        <p>Have a project in mind? Fill in the form and we'll get back to you shortly.</p>
-        <ul class="contact-meta">
-          <li>
-            <span class="contact-meta-icon"><i class="fa-solid fa-envelope"></i></span>
-            <a href="mailto:hello@unikware.in">hello@unikware.in</a>
-          </li>
-          <li>
-            <span class="contact-meta-icon"><i class="fa-solid fa-location-dot"></i></span>
-            <span>Available Worldwide &amp; Remote</span>
-          </li>
-          <li>
-            <span class="contact-meta-icon"><i class="fa-solid fa-clock"></i></span>
-            <span>Mon – Fri &nbsp;·&nbsp; 9 AM – 6 PM</span>
-          </li>
-        </ul>
-        <div class="contact-services-badges">
-          <span class="badge-pill"><i class="fa-solid fa-code"></i> Software Dev</span>
-          <span class="badge-pill"><i class="fa-solid fa-globe"></i> Web Apps</span>
-          <span class="badge-pill"><i class="fa-solid fa-mobile-screen-button"></i> Mobile Apps</span>
-          <span class="badge-pill"><i class="fa-solid fa-database"></i> ERP</span>
-        </div>
-
-        <div class="contact-assurance">
-          <div class="assurance-item">
-            <span class="assurance-icon"><i class="fa-solid fa-bolt"></i></span>
-            <div>
-              <strong>24-hour response</strong>
-              <p>We reply to every enquiry within one business day.</p>
-            </div>
-          </div>
-          <!-- <div class="assurance-item">
-            <span class="assurance-icon"><i class="fa-solid fa-shield-halved"></i></span>
-            <div>
-              <strong>NDA on request</strong>
-              <p>Your idea stays yours — confidentiality guaranteed.</p>
-            </div>
-          </div>
-          <div class="assurance-item">
-            <span class="assurance-icon"><i class="fa-solid fa-comments"></i></span>
-            <div>
-              <strong>Free consultation</strong>
-              <p>No commitment — just an honest chat about your project.</p>
-            </div>
-          </div> -->
-        </div>
-      </div>
-
-      <!-- Right: form -->
-      <div class="contact-form-wrap" data-animate data-delay="150">
-        <form id="contactForm" novalidate>
-          <div class="form-row">
             <div class="form-group">
-              <label for="cf-name">Full Name <span class="req">*</span></label>
-              <div class="input-wrap">
-                <i class="fa-solid fa-user input-icon"></i>
-                <input type="text" id="cf-name" name="from_name" placeholder="John Smith" required autocomplete="name" />
+              <label for="cf-service">What can we help with? <span class="req">*</span></label>
+              <div class="input-wrap select-wrap">
+                <i class="fa-solid fa-briefcase input-icon"></i>
+                <select id="cf-service" name="service" required>
+                  <option value="" disabled selected>— Select an enquiry type —</option>
+                  <option value="Product enquiry — UnikNexus">Product enquiry — UnikNexus</option>
+                  <option value="Product enquiry — UnikLearn / Learn Infinity">Product enquiry — UnikLearn / Learn Infinity</option>
+                  <option value="Product enquiry — UnikQuest">Product enquiry — UnikQuest</option>
+                  <option value="Product enquiry — UnikClinic">Product enquiry — UnikClinic</option>
+                  <option value="Custom Software Development">Custom Software Development</option>
+                  <option value="Web / Mobile Application">Web / Mobile Application</option>
+                  <option value="ERP &amp; Business Solutions">ERP &amp; Business Solutions</option>
+                  <option value="Technology Consulting">Technology Consulting</option>
+                  <option value="Learning Partnership">Learning Partnership / Institution</option>
+                  <option value="Other">Other / Not Sure Yet</option>
+                </select>
+                <i class="fa-solid fa-chevron-down select-arrow"></i>
               </div>
-              <span class="field-error" id="err-name"></span>
+              <span class="field-error" id="err-service"></span>
             </div>
             <div class="form-group">
-              <label for="cf-email">Email Address <span class="req">*</span></label>
-              <div class="input-wrap">
-                <i class="fa-solid fa-envelope input-icon"></i>
-                <input type="email" id="cf-email" name="from_email" placeholder="john@company.com" required autocomplete="email" />
+              <label for="cf-message">Tell us more <span class="req">*</span></label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fa-solid fa-pen-to-square input-icon"></i>
+                <textarea id="cf-message" name="message" rows="4" placeholder="Briefly describe your idea, project or question…" required></textarea>
               </div>
-              <span class="field-error" id="err-email"></span>
+              <span class="field-error" id="err-message"></span>
             </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="cf-phone">Phone Number</label>
-              <div class="input-wrap">
-                <i class="fa-solid fa-phone input-icon"></i>
-                <input type="tel" id="cf-phone" name="phone" placeholder="+1 234 567 8900" autocomplete="tel" />
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="cf-company">Company / Organisation</label>
-              <div class="input-wrap">
-                <i class="fa-solid fa-building input-icon"></i>
-                <input type="text" id="cf-company" name="company" placeholder="Acme Inc." autocomplete="organization" />
+            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+              <span class="btn-label">Send Message <i class="fa-solid fa-paper-plane arrow"></i></span>
+              <span class="btn-loading" hidden><i class="fa-solid fa-spinner fa-spin"></i> Sending…</span>
+            </button>
+            <div class="form-success" id="formSuccess" hidden>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <strong>Message sent!</strong>
+                <p>Thanks for reaching out. We'll be in touch within 1 business day.</p>
               </div>
             </div>
-          </div>
-          <div class="form-group">
-            <label for="cf-service">Service You're Interested In <span class="req">*</span></label>
-            <div class="input-wrap select-wrap">
-              <i class="fa-solid fa-briefcase input-icon"></i>
-              <select id="cf-service" name="service" required>
-                <option value="" disabled selected>— Select a service —</option>
-                <option value="Software Development">Software Development</option>
-                <option value="Web Applications">Web Applications</option>
-                <option value="Mobile Apps">Mobile Apps</option>
-                <option value="ERP Solutions">ERP Solutions</option>
-                <option value="SaaS / Product">SaaS / Product</option>
-                <option value="Other">Other / Not Sure Yet</option>
-              </select>
-              <i class="fa-solid fa-chevron-down select-arrow"></i>
+            <div class="form-error-msg" id="formErrorMsg" hidden>
+              <i class="fa-solid fa-triangle-exclamation"></i>
+              <p>Something went wrong. Please email us directly at <a href="mailto:hello@unikware.in">hello@unikware.in</a>.</p>
             </div>
-            <span class="field-error" id="err-service"></span>
-          </div>
-          <div class="form-group">
-            <label for="cf-message">Tell Us About Your Project <span class="req">*</span></label>
-            <div class="input-wrap textarea-wrap">
-              <i class="fa-solid fa-pen-to-square input-icon"></i>
-              <textarea id="cf-message" name="message" rows="4" placeholder="Briefly describe what you're looking to build, your timeline, and any key requirements…" required></textarea>
-            </div>
-            <span class="field-error" id="err-message"></span>
-          </div>
-          <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
-            <span class="btn-label">Send Message <i class="fa-solid fa-paper-plane arrow"></i></span>
-            <span class="btn-loading" hidden><i class="fa-solid fa-spinner fa-spin"></i> Sending…</span>
-          </button>
-          <div class="form-success" id="formSuccess" hidden>
-            <i class="fa-solid fa-circle-check"></i>
-            <div>
-              <strong>Message sent!</strong>
-              <p>Thanks for reaching out. We'll be in touch within 1 business day.</p>
-            </div>
-          </div>
-          <div class="form-error-msg" id="formErrorMsg" hidden>
-            <i class="fa-solid fa-triangle-exclamation"></i>
-            <p>Something went wrong. Please email us directly at <a href="mailto:hello@unikware.in">hello@unikware.in</a>.</p>
-          </div>
-        </form>
+          </form>
+        </div>
       </div>
+    </section>
+  </main>
 
-    </div>
-  </section>
-
-  <!-- ═══════════ FOOTER ═══════════ -->
+  <!-- ═══════════ 9 · FOOTER ═══════════ -->
   <footer class="footer">
     <div class="container footer-top">
       <div class="footer-col footer-brand">
-        <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="UnikWare" class="logo-img footer-logo-img" /></a>
-        <p>We build scalable software solutions that help businesses grow, innovate and succeed.</p>
+        <a href="/" class="logo" aria-label="UnikWare — home"><img src="/assets/images/logo.png" alt="UnikWare" class="logo-img footer-logo-img" width="140" height="34" /></a>
+        <p>Technology that builds. Learning that empowers. UnikWare creates digital products and mentor-led learning experiences.</p>
         <div class="footer-social">
           <a href="mailto:hello@unikware.in" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
         </div>
       </div>
       <div class="footer-col">
-        <h5>Quick Links</h5>
+        <h5>Products</h5>
         <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#solutions">Solutions</a></li>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#careers">Careers</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="/products/uniknexus/">UnikNexus</a></li>
+          <li><a href="/products/uniklearn/">UnikLearn</a></li>
+          <li><a href="/products/unikquest/">UnikQuest</a></li>
+          <li><a href="/products/unikclinic/">UnikClinic</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h5>Services</h5>
         <ul>
-          <li><a href="#services">Software Development</a></li>
-          <li><a href="#services">Web Applications</a></li>
-          <li><a href="#services">Mobile Apps</a></li>
-          <li><a href="#services">ERP Solutions</a></li>
+          <li><a href="/services/#custom-software">Custom Software</a></li>
+          <li><a href="/services/#web-apps">Web Applications</a></li>
+          <li><a href="/services/#mobile-apps">Mobile Apps</a></li>
+          <li><a href="/services/#erp">ERP &amp; Business Solutions</a></li>
+          <li><a href="/services/#consulting">Technology Consulting</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Legal</h5>
+        <h5>Company</h5>
         <ul>
-          <li><a href="privacy-policy.html">Privacy Policy</a></li>
-          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/products/uniklearn/">Learning</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms-and-conditions.html">Terms &amp; Conditions</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h5>Get in Touch</h5>
         <ul class="footer-contact-list">
           <li><i class="fa-solid fa-envelope"></i><a href="mailto:hello@unikware.in">hello@unikware.in</a></li>
-          <li><i class="fa-solid fa-phone"></i><a href="tel:+919043669210">+91 9043669210</a></li>
+          <li><i class="fa-solid fa-phone"></i><a href="tel:+919043669210">+91 90436 69210</a></li>
           <li><i class="fa-solid fa-location-dot"></i><span>Chennai, Tamil Nadu, India</span></li>
         </ul>
       </div>
@@ -571,16 +511,15 @@ content="Building scalable software for the digital future.">
       <div class="container footer-bottom-inner">
         <p>&copy; 2026 UnikWare. All rights reserved.</p>
         <div class="footer-links">
-          <a href="privacy-policy.html">Privacy Policy</a>
-          <a href="terms-and-conditions.html">Terms</a>
+          <a href="/privacy-policy.html">Privacy Policy</a>
+          <a href="/terms-and-conditions.html">Terms &amp; Conditions</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="assets/js/config.js"></script>
-  <script src="assets/js/common.js"></script>
-  <script src="assets/js/home.js"></script>
-  <script src="assets/js/contact.js"></script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/common.js"></script>
+  <script src="/assets/js/contact.js"></script>
 </body>
 </html>

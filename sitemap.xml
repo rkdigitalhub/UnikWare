@@ -7,13 +7,48 @@
 </url>
 
 <url>
+  <loc>https://unikware.in/products/</loc>
+  <priority>0.9</priority>
+</url>
+
+<url>
+  <loc>https://unikware.in/products/uniknexus/</loc>
+  <priority>0.8</priority>
+</url>
+
+<url>
+  <loc>https://unikware.in/products/uniklearn/</loc>
+  <priority>0.8</priority>
+</url>
+
+<url>
+  <loc>https://unikware.in/products/unikquest/</loc>
+  <priority>0.8</priority>
+</url>
+
+<url>
+  <loc>https://unikware.in/products/unikclinic/</loc>
+  <priority>0.8</priority>
+</url>
+
+<url>
+  <loc>https://unikware.in/services/</loc>
+  <priority>0.7</priority>
+</url>
+
+<url>
+  <loc>https://unikware.in/about/</loc>
+  <priority>0.7</priority>
+</url>
+
+<url>
   <loc>https://unikware.in/privacy-policy.html</loc>
-  <priority>0.5</priority>
+  <priority>0.3</priority>
 </url>
 
 <url>
   <loc>https://unikware.in/terms-and-conditions.html</loc>
-  <priority>0.5</priority>
+  <priority>0.3</priority>
 </url>
 
 </urlset>

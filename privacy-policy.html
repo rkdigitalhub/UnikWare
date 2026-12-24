@@ -3,35 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – UnikWare</title>
-  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <title>Privacy Policy — UnikWare</title>
+  <meta name="description" content="UnikWare's privacy policy — what data we collect, why we collect it, and how we protect it." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://unikware.in/privacy-policy.html" />
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <link rel="stylesheet" href="assets/css/legal.css" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <link rel="stylesheet" href="/assets/css/legal.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script src="assets/js/theme-init.js"></script>
+  <script src="/assets/js/theme-init.js"></script>
 </head>
 <body>
 
-  <!-- ═══════════ NAVBAR ═══════════ -->
-  <header class="navbar" id="navbar">
+  <!-- ═══════════ HEADER ═══════════ -->
+  <header class="site-header" id="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="UnikWare" class="logo-img" /></a>
-      <nav class="nav-links" id="navLinks">
-        <a href="index.html">Home</a>
-        <a href="index.html#services">Services</a>
-        <a href="index.html#solutions">Solutions</a>
-        <a href="index.html#about">About Us</a>
-        <a href="index.html#careers">Careers</a>
-        <a href="index.html#contact">Contact</a>
+      <a href="/" class="logo" aria-label="UnikWare — home"><img src="/assets/images/logo.png" alt="UnikWare" class="logo-img" width="164" height="40" /></a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <div class="nav-item has-sub">
+          <a href="/products/" class="nav-link">Products</a>
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-label="Toggle products menu"><i class="fa-solid fa-chevron-down"></i></button>
+          <div class="submenu">
+            <a href="/products/uniknexus/"><strong>UnikNexus</strong><span>Campus community ecosystem</span></a>
+            <a href="/products/uniklearn/"><strong>UnikLearn</strong><span>Digital learning platform</span></a>
+            <a href="/products/unikquest/"><strong>UnikQuest</strong><span>Survey &amp; feedback platform</span></a>
+            <a href="/products/unikclinic/"><strong>UnikClinic</strong><span>Clinic &amp; patient workflows</span></a>
+            <a href="/products/" class="submenu-all"><strong>All products <i class="fa-solid fa-arrow-right"></i></strong></a>
+          </div>
+        </div>
+        <a href="/services/">Services</a>
+        <a href="/products/uniklearn/">Learning</a>
+        <a href="/about/">About Us</a>
+        <a href="/#contact">Contact</a>
       </nav>
-      <a href="index.html#contact" class="btn btn-primary nav-cta">Get in Touch <i class="fa-solid fa-arrow-right arrow"></i></a>
-      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-        <i class="fa-solid fa-moon" id="themeIcon"></i>
-      </button>
-      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="nav-actions">
+        <a href="/#contact" class="btn btn-primary nav-cta">Let's Talk</a>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -121,7 +136,6 @@
           <p>What we store locally:</p>
           <ul>
             <li><strong>Theme preference:</strong> Saved in your browser's local storage so dark/light mode persists between visits.</li>
-            <li><strong>Session data:</strong> A session flag so the welcome splash screen is not shown on every page load within the same browsing session.</li>
           </ul>
           <p>You can clear this data at any time through your browser settings. Some features (such as theme persistence) may not work as expected if local storage is disabled.</p>
         </section>
@@ -181,17 +195,63 @@
 
   <!-- ═══════════ FOOTER ═══════════ -->
   <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-col footer-brand">
+        <a href="/" class="logo" aria-label="UnikWare — home"><img src="/assets/images/logo.png" alt="UnikWare" class="logo-img footer-logo-img" width="140" height="34" /></a>
+        <p>Technology that builds. Learning that empowers. UnikWare creates digital products and mentor-led learning experiences.</p>
+        <div class="footer-social">
+          <a href="mailto:hello@unikware.in" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Products</h5>
+        <ul>
+          <li><a href="/products/uniknexus/">UnikNexus</a></li>
+          <li><a href="/products/uniklearn/">UnikLearn</a></li>
+          <li><a href="/products/unikquest/">UnikQuest</a></li>
+          <li><a href="/products/unikclinic/">UnikClinic</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="/services/#custom-software">Custom Software</a></li>
+          <li><a href="/services/#web-apps">Web Applications</a></li>
+          <li><a href="/services/#mobile-apps">Mobile Apps</a></li>
+          <li><a href="/services/#erp">ERP &amp; Business Solutions</a></li>
+          <li><a href="/services/#consulting">Technology Consulting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/products/uniklearn/">Learning</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms-and-conditions.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Get in Touch</h5>
+        <ul class="footer-contact-list">
+          <li><i class="fa-solid fa-envelope"></i><a href="mailto:hello@unikware.in">hello@unikware.in</a></li>
+          <li><i class="fa-solid fa-phone"></i><a href="tel:+919043669210">+91 90436 69210</a></li>
+          <li><i class="fa-solid fa-location-dot"></i><span>Chennai, Tamil Nadu, India</span></li>
+        </ul>
+      </div>
+    </div>
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
         <p>&copy; 2026 UnikWare. All rights reserved.</p>
         <div class="footer-links">
-          <a href="privacy-policy.html">Privacy Policy</a>
-          <a href="terms-and-conditions.html">Terms</a>
+          <a href="/privacy-policy.html">Privacy Policy</a>
+          <a href="/terms-and-conditions.html">Terms &amp; Conditions</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="assets/js/common.js"></script>
+  <script src="/assets/js/common.js"></script>
 </body>
 </html>
