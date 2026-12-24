@@ -3,12 +3,18 @@
   'use strict';
 
   var splash = document.getElementById('splashScreen');
-  if (splash && !sessionStorage.getItem('uw-splash-seen')) {
+  var splashSeen = false;
+  try {
+    splashSeen = !!sessionStorage.getItem('uw-splash-seen');
+  } catch (e) {}
+  if (splash && !splashSeen) {
     document.body.style.overflow = 'hidden';
     setTimeout(function () {
       splash.classList.add('hide');
       document.body.style.overflow = '';
-      sessionStorage.setItem('uw-splash-seen', '1');
+      try {
+        sessionStorage.setItem('uw-splash-seen', '1');
+      } catch (e) {}
     }, 3000);
   } else if (splash) {
     splash.classList.add('hide');

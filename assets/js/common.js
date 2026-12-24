@@ -18,6 +18,10 @@
     }
   }
 
+  // Sync icon and hero image with the theme set by theme-init.js
+  var initial = document.documentElement.getAttribute('data-theme');
+  if (initial) applyTheme(initial);
+
   var toggle = document.getElementById('themeToggle');
   if (toggle) {
     toggle.addEventListener('click', function () {
