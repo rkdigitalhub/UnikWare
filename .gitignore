@@ -1,0 +1,9 @@
+# Local secrets — never commit
+assets/js/config.js
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

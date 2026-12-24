@@ -22,10 +22,10 @@ content="Building scalable software for the digital future.">
 
 <meta name="robots" content="index, follow">
   <link rel="icon" type="image/png" href="assets/images/favicon.png" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script>try{var t=localStorage.getItem('uw-theme');if(t)document.documentElement.setAttribute('data-theme',t);else if(window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+  <script src="assets/js/theme-init.js"></script>
 </head>
 <body>
 
@@ -39,7 +39,7 @@ content="Building scalable software for the digital future.">
   <!-- ═══════════ NAVBAR ═══════════ -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#" class="logo"><img src="assets/images/logo.png" alt="UnikWare" class="logo-img" /></a>
+      <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="UnikWare" class="logo-img" /></a>
       <nav class="nav-links" id="navLinks">
         <a href="#home" class="active">Home</a>
         <a href="#services">Services</a>
@@ -49,10 +49,10 @@ content="Building scalable software for the digital future.">
         <a href="#contact">Contact</a>
       </nav>
       <a href="#contact" class="btn btn-primary nav-cta">Get in Touch <i class="fa-solid fa-arrow-right arrow"></i></a>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
         <i class="fa-solid fa-moon" id="themeIcon"></i>
       </button>
-      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -525,12 +525,9 @@ content="Building scalable software for the digital future.">
   <footer class="footer">
     <div class="container footer-top">
       <div class="footer-col footer-brand">
-        <a href="#" class="logo"><img src="assets/images/logo.png" alt="UnikWare" class="logo-img footer-logo-img" /></a>
+        <a href="index.html" class="logo"><img src="assets/images/logo.png" alt="UnikWare" class="logo-img footer-logo-img" /></a>
         <p>We build scalable software solutions that help businesses grow, innovate and succeed.</p>
         <div class="footer-social">
-          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
           <a href="mailto:hello@unikware.in" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
         </div>
       </div>
@@ -555,11 +552,8 @@ content="Building scalable software for the digital future.">
         </ul>
       </div>
       <div class="footer-col">
-        <h5>Resources</h5>
+        <h5>Legal</h5>
         <ul>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">Case Studies</a></li>
-          <li><a href="#">Documentation</a></li>
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
           <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
         </ul>
@@ -584,6 +578,9 @@ content="Building scalable software for the digital future.">
     </div>
   </footer>
 
-  <script src="assets/js/script.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/home.js"></script>
+  <script src="assets/js/contact.js"></script>
 </body>
 </html>
